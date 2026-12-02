@@ -1,0 +1,253 @@
+{
+  "hero": {
+    "eyebrow": "Division 21 — Cyber Defense & Ethical Hacking Unit",
+    "title": "Website Hack Recovery, VAPT & Enterprise Cyber Security",
+    "subtitle": "Rapid incident containment, OWASP-aligned penetration testing, mobile & web bug hunting, and 24/7 server hardening engineered to keep your business resilient.",
+    "primaryCta": "Request Free Security Assessment",
+    "secondaryCta": "Emergency Hack Recovery"
+  },
+  "threatStats": [
+    { "value": "24/7", "label": "Incident Response Desk" },
+    { "value": "OWASP", "label": "Top 10 & ASVS Aligned" },
+    { "value": "Zero-Trust", "label": "Server & API Hardening" },
+    { "value": "100%", "label": "Authorized Ethical Testing" }
+  ],
+  "emergencyBanner": {
+    "eyebrow": "Urgent Incident Response",
+    "title": "Website Hacked, Defaced, or Redirecting Users?",
+    "description": "Our rapid-response cyber unit isolates compromised servers, eradicates hidden backdoors and malware payloads, clears Google blacklist warnings, and hardens your stack against re-infection."
+  },
+  "methodology": [
+    {
+      "step": "01",
+      "title": "Recon & Attack Surface Scan",
+      "description": "Mapping domains, subdomains, APIs, cloud buckets, open ports, and third-party dependencies."
+    },
+    {
+      "step": "02",
+      "title": "Manual Penetration Testing",
+      "description": "Deep ethical exploitation testing for auth bypass, SQLi, XSS, SSRF, IDOR, and business logic flaws."
+    },
+    {
+      "step": "03",
+      "title": "Patching & Server Hardening",
+      "description": "Actionable remediation guidance, WAF/firewall rules, SSL/TLS enforcement, and malware eradication."
+    },
+    {
+      "step": "04",
+      "title": "Security Certificate & Monitoring",
+      "description": "Re-testing verification, executive VAPT compliance report, and continuous uptime & threat monitoring."
+    }
+  ],
+  "services": [
+    {
+      "slug": "website-hack-recovery",
+      "title": "Website Hack Recovery & Emergency Response",
+      "severityBadge": "Emergency",
+      "shortDesc": "Immediate breach containment, backdoor removal, Google blacklist delisting, and clean site restoration.",
+      "overview": "When a website is compromised—whether through spam redirects, defacement, SEO pharma hacks, or unauthorized admin accounts—every minute of downtime costs trust and revenue. Our emergency recovery unit acts fast to isolate, clean, and restore your web property.",
+      "whatWeTest": [
+        "Core CMS, framework, and plugin file integrity verification",
+        "Hidden PHP/JS backdoors, cron jobs, and unauthorized SSH keys",
+        "Database injection payloads and rogue administrator accounts",
+        "DNS hijacking, SSL misconfigurations, and malicious redirects"
+      ],
+      "deliverables": [
+        "Clean, verified restoration of website files and database",
+        "Complete eradication of backdoors and malicious scripts",
+        "Google Safe Browsing / search blacklist review submission support",
+        "Post-incident root-cause summary and hardening checklist"
+      ],
+      "process": [
+        { "step": "01", "title": "Containment & Snapshot", "desc": "Isolate the compromised environment and take forensic backups." },
+        { "step": "02", "title": "Deep Forensic Scan", "desc": "Identify entry vectors, webshells, and modified core files." },
+        { "step": "03", "title": "Clean Removal & Patching", "desc": "Eradicate malware, rotate credentials, and patch vulnerable plugins/APIs." },
+        { "step": "04", "title": "Hardening & Restoration", "desc": "Deploy WAF rules, enforce least-privilege permissions, and restore live traffic." }
+      ],
+      "timeline": "4 – 24 Hours (Priority Emergency Turnaround)",
+      "faqs": [
+        {
+          "q": "Can you recover a hacked WordPress, Next.js, or custom PHP site?",
+          "a": "Yes. We handle WordPress, WooCommerce, custom PHP/Laravel, Node.js/Next.js, and cloud-hosted applications."
+        },
+        {
+          "q": "Will my website data or SEO rankings be lost?",
+          "a": "We prioritize preserving legitimate database records and clean URLs while removing malicious SEO spam pages and requesting Google Safe Browsing re-indexing."
+        },
+        {
+          "q": "How do you prevent the site from being hacked again?",
+          "a": "We close the original entry vector, rotate all credentials/API keys, configure WAF rules, and disable insecure file execution paths."
+        }
+      ]
+    },
+    {
+      "slug": "vapt-security-testing",
+      "title": "Vulnerability Assessment & Penetration Testing (VAPT)",
+      "severityBadge": "Enterprise VAPT",
+      "shortDesc": "Comprehensive OWASP-aligned manual and automated security audits for web apps, cloud, and networks.",
+      "overview": "Automated scanners miss complex business logic and chained vulnerabilities. Our VAPT service combines deep manual ethical hacking with structured vulnerability assessment to uncover real-world attack paths before adversaries do.",
+      "whatWeTest": [
+        "OWASP Top 10 (Broken Access Control, Injection, Cryptographic Failures)",
+        "Authentication, session management, JWT, and OAuth/SSO flows",
+        "Privilege escalation, IDOR, CSRF, SSRF, and race conditions",
+        "Cloud configuration, exposed ports, and TLS cipher suites"
+      ],
+      "deliverables": [
+        "Executive Risk Summary for leadership & compliance stakeholders",
+        "Technical VAPT Report with CVSS scores and reproducible PoCs",
+        "Developer-ready remediation guidance for every finding",
+        "Complimentary re-testing & VAPT closure certificate post-patching"
+      ],
+      "process": [
+        { "step": "01", "title": "Scope & Authorization", "desc": "Define target URLs, IPs, user roles, and sign Rules of Engagement." },
+        { "step": "02", "title": "Automated & Manual Recon", "desc": "Map endpoints, parameters, and attack surface." },
+        { "step": "03", "title": "Exploitation & PoC Validation", "desc": "Manually test vulnerabilities and eliminate false positives." },
+        { "step": "04", "title": "Reporting & Re-Verification", "desc": "Deliver VAPT report and verify fixes after your team patches them." }
+      ],
+      "timeline": "5 – 10 Working Days",
+      "faqs": [
+        {
+          "q": "Is a VAPT certificate provided after remediation?",
+          "a": "Yes. Once your engineering team resolves critical and high findings and we verify the fixes, we issue a VAPT Compliance / Closure Certificate."
+        },
+        {
+          "q": "Do you test in staging or production?",
+          "a": "We recommend staging environments for intrusive tests, or controlled non-destructive testing windows in production."
+        }
+      ]
+    },
+    {
+      "slug": "web-mobile-bug-testing",
+      "title": "Web & Mobile App Bug Testing",
+      "severityBadge": "AppSec QA",
+      "shortDesc": "Pre-release security and functional bug hunting across Android, iOS, and modern web applications.",
+      "overview": "Shipping fast shouldn't mean shipping vulnerable code. We audit Android (APK), iOS (IPA), and web applications to catch insecure local storage, hardcoded secrets, API flaws, and edge-case functional bugs prior to launch.",
+      "whatWeTest": [
+        "Hardcoded API keys, tokens, and secrets in client bundles",
+        "Insecure local storage, SQLite/SharedPreferences, and keychain usage",
+        "SSL pinning bypass, deep-link hijacking, and exported components",
+        "Payment gateway tampering, OTP bypass, and rate-limit flaws"
+      ],
+      "deliverables": [
+        "Detailed Bug & Security Defect Log categorized by severity",
+        "Step-by-step reproduction videos/screenshots and payload traces",
+        "Mobile binary hardening and API rate-limiting recommendations",
+        "Pre-launch sign-off verification"
+      ],
+      "process": [
+        { "step": "01", "title": "Build Intake", "desc": "Review APK/IPA builds, staging web URLs, and test credentials." },
+        { "step": "02", "title": "Static & Dynamic Analysis", "desc": "Decompile client binaries and intercept live API traffic." },
+        { "step": "03", "title": "Business Logic Testing", "desc": "Test checkout, auth, KYC, and role-based workflows." },
+        { "step": "04", "title": "Fix Verification", "desc": "Re-test patched builds before App Store / Play Store release." }
+      ],
+      "timeline": "4 – 8 Working Days",
+      "faqs": [
+        {
+          "q": "Do you test React Native and Flutter apps as well?",
+          "a": "Yes, we audit native Android/iOS as well as React Native, Flutter, and hybrid mobile applications."
+        },
+        {
+          "q": "Can you test payment and OTP flows?",
+          "a": "Yes, we specifically test for price manipulation, webhook spoofing, and OTP brute-force or bypass vectors."
+        }
+      ]
+    },
+    {
+      "slug": "malware-ransomware-removal",
+      "title": "Malware & Ransomware Removal",
+      "severityBadge": "Forensic Cleanup",
+      "shortDesc": "Forensic eradication of malicious payloads, cryptominers, trojans, and unauthorized persistence scripts.",
+      "overview": "Malware and cryptomining scripts degrade server performance, exfiltrate customer data, and trigger hosting suspensions. We perform deep forensic cleanup across Linux/Windows servers, containers, and web roots.",
+      "whatWeTest": [
+        "Running processes, rogue daemons, and hidden memory-resident payloads",
+        "Unauthorized cron jobs, systemd services, and startup scripts",
+        "Compromised SSH keys, sudoers entries, and user accounts",
+        "Outbound C2 (Command & Control) network connections"
+      ],
+      "deliverables": [
+        "Complete malware & payload eradication report",
+        "Process, cron, and user account integrity audit",
+        "Credential & secret rotation checklist",
+        "Server containment and re-infection prevention controls"
+      ],
+      "process": [
+        { "step": "01", "title": "Triage & Isolation", "desc": "Block malicious outbound C2 traffic and preserve logs." },
+        { "step": "02", "title": "Forensic Hunt", "desc": "Scan file systems, processes, and persistence mechanisms." },
+        { "step": "03", "title": "Eradication", "desc": "Remove malicious binaries, webshells, and unauthorized keys." },
+        { "step": "04", "title": "Clean Validation", "desc": "Monitor server telemetry to confirm zero persistence." }
+      ],
+      "timeline": "6 – 48 Hours depending on infrastructure size",
+      "faqs": [
+        {
+          "q": "My hosting provider suspended my VPS due to malware/abuse. Can you help?",
+          "a": "Yes. We clean the server, document the remediation steps, and help you provide a formal cleanup report to lift the suspension."
+        }
+      ]
+    },
+    {
+      "slug": "api-server-security-audit",
+      "title": "API & Server Security Audit",
+      "severityBadge": "Cloud & API",
+      "shortDesc": "Deep security review of REST/GraphQL APIs, Linux servers, Docker containers, and cloud IAM.",
+      "overview": "Modern applications rely on interconnected APIs and cloud servers. A single misconfigured S3 bucket, unauthenticated endpoint, or overly permissive IAM role can expose an entire organization.",
+      "whatWeTest": [
+        "OWASP API Security Top 10 (BOLA/IDOR, Broken Auth, Mass Assignment)",
+        "GraphQL introspection, batching abuse, and query depth limits",
+        "Linux SSH hardening, fail2ban, kernel/package patch levels",
+        "Docker, Nginx/Apache, and cloud storage/IAM permissions"
+      ],
+      "deliverables": [
+        "API endpoint security matrix & vulnerability report",
+        "Server & cloud configuration hardening baseline (CIS aligned)",
+        "Nginx/API gateway rate-limiting & header configurations",
+        "Post-remediation validation review"
+      ],
+      "process": [
+        { "step": "01", "title": "Architecture Review", "desc": "Audit API specs (OpenAPI/Postman) and server topology." },
+        { "step": "02", "title": "API Fuzzing & Auth Testing", "desc": "Test authorization boundaries across user/admin tokens." },
+        { "step": "03", "title": "Server & Cloud Audit", "desc": "Inspect firewall rules, ports, IAM roles, and secrets handling." },
+        { "step": "04", "title": "Hardening Blueprint", "desc": "Deliver prioritized fixes and configuration snippets." }
+      ],
+      "timeline": "4 – 7 Working Days",
+      "faqs": [
+        {
+          "q": "Do you support AWS, DigitalOcean, GCP, and Vercel setups?",
+          "a": "Yes. We audit Linux VPS, AWS, GCP, Azure, Docker/Kubernetes, and serverless API deployments."
+        }
+      ]
+    },
+    {
+      "slug": "ssl-firewall-hardening",
+      "title": "SSL/Firewall Hardening & Continuous Monitoring",
+      "severityBadge": "24/7 Hardening",
+      "shortDesc": "WAF deployment, DDoS mitigation, TLS/SSL enforcement, security headers, and continuous uptime monitoring.",
+      "overview": "Proactive defense is far less costly than emergency recovery. We harden your perimeter with enterprise Web Application Firewalls (WAF), strict SSL/TLS policies, HTTP security headers, and continuous alerting.",
+      "whatWeTest": [
+        "SSL/TLS protocol versions, HSTS, and certificate auto-renewal",
+        "WAF rule tuning against SQLi, XSS, bot scraping, and DDoS",
+        "HTTP security headers (CSP, X-Frame-Options, Referrer-Policy)",
+        "Uptime, SSL expiry, and unauthorized file-change alerting"
+      ],
+      "deliverables": [
+        "Hardened Cloudflare / AWS WAF / server firewall configuration",
+        "A+ SSL Labs grade TLS & security header setup",
+        "Automated off-site backup verification schedule",
+        "Monthly security health & threat summary"
+      ],
+      "process": [
+        { "step": "01", "title": "Perimeter Assessment", "desc": "Evaluate current DNS, CDN, firewall, and SSL posture." },
+        { "step": "02", "title": "WAF & DDoS Setup", "desc": "Configure managed WAF rulesets and bot/rate-limit policies." },
+        { "step": "03", "title": "TLS & Header Enforcement", "desc": "Enforce TLS 1.2/1.3, HSTS, and strict CSP headers." },
+        { "step": "04", "title": "Continuous Monitoring", "desc": "Enable 24/7 uptime, port, and integrity alerts." }
+      ],
+      "timeline": "2 – 4 Working Days for initial hardening",
+      "faqs": [
+        {
+          "q": "Will WAF or firewall hardening slow down our website?",
+          "a": "No. Properly tuned edge WAFs (such as Cloudflare) actually improve global latency while filtering malicious traffic before it hits your origin server."
+        }
+      ]
+    }
+  ]
+}
+

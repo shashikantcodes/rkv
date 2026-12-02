@@ -1,0 +1,101 @@
+{
+  "megaMenuGroups": [
+    {
+      "id": "business-solutions",
+      "label": "Business Solutions",
+      "description": "Incorporation, tax, accounting, ROC compliance & statutory licensing.",
+      "divisionIds": [1, 2, 3, 4, 5, 6],
+      "featuredCta": {
+        "eyebrow": "Launch Ready",
+        "title": "Start & Structure Your Company",
+        "description": "Complete MCA incorporation, GST, DPIIT Startup India, and compliance setup.",
+        "label": "Book Setup Call",
+        "href": "/contact"
+      }
+    },
+    {
+      "id": "legal-certifications",
+      "label": "Legal & Certifications",
+      "description": "Trademark, IP protection, and global ISO / quality certifications.",
+      "divisionIds": [7, 8],
+      "featuredCta": {
+        "eyebrow": "Brand & Quality",
+        "title": "Protect IP & Get ISO Certified",
+        "description": "Safeguard your brand assets and unlock enterprise & tender eligibility.",
+        "label": "Request IP / ISO Audit",
+        "href": "/contact"
+      }
+    },
+    {
+      "id": "finance-funding",
+      "label": "Finance & Funding",
+      "description": "Government grants, MSME subsidies, business loans & VC readiness.",
+      "divisionIds": [9, 10, 11],
+      "directLinks": [
+        {
+          "label": "Govt Schemes & Grants Directory",
+          "href": "/schemes",
+          "badge": "Featured"
+        }
+      ],
+      "featuredCta": {
+        "eyebrow": "Capital & Grants",
+        "title": "Explore Govt Funding Schemes",
+        "description": "Startup India Seed Fund, CGTMSE, PMEGP, MUDRA & GeM Portal assistance.",
+        "label": "View All Schemes",
+        "href": "/schemes"
+      }
+    },
+    {
+      "id": "technology-cyber",
+      "label": "Technology & Cyber Security",
+      "description": "Web/App engineering, AI automation, VAPT & emergency hack recovery.",
+      "divisionIds": [12, 13, 14, 21],
+      "featuredCta": {
+        "eyebrow": "Division 21 — Urgent Defense",
+        "title": "Cyber Security & VAPT Unit",
+        "description": "Website hack recovery, penetration testing, and 24/7 server hardening.",
+        "label": "Explore Cyber Defense",
+        "href": "/cyber-security"
+      }
+    },
+    {
+      "id": "growth-operations",
+      "label": "Growth & Operations",
+      "description": "Digital marketing, sales BD, HR, export-import, restructuring & BPO.",
+      "divisionIds": [15, 16, 17, 18, 19, 20],
+      "featuredCta": {
+        "eyebrow": "Scale Operations",
+        "title": "Accelerate Revenue & Teams",
+        "description": "Performance marketing, inside sales pods, HR payroll, and managed ops.",
+        "label": "Schedule Growth Review",
+        "href": "/contact"
+      }
+    }
+  ],
+  "topLinks": [
+    { "label": "About Us", "href": "/about" },
+    { "label": "Contact Us", "href": "/contact" }
+  ],
+  "ctaButton": {
+    "label": "Get Consultation",
+    "href": "/contact"
+  },
+  "footer": {
+    "quickLinks": [
+      { "label": "Home", "href": "/" },
+      { "label": "About RK VNEXA", "href": "/about" },
+      { "label": "Govt Schemes & Grants", "href": "/schemes" },
+      { "label": "Cyber Security & VAPT", "href": "/cyber-security" },
+      { "label": "Contact & Consultation", "href": "/contact" }
+    ],
+    "coreDivisions": [
+      { "label": "Company & Business Registration", "href": "/services/company-business-registration" },
+      { "label": "Taxation, GST & Virtual CFO", "href": "/services/taxation-gst-services" },
+      { "label": "Startup Funding & Pitch Decks", "href": "/services/startup-funding-investor-support" },
+      { "label": "Website, App & AI Automation", "href": "/services/ai-automation-digital-transformation" },
+      { "label": "Cyber Security & Hack Recovery", "href": "/services/cyber-security-ethical-hacking" }
+    ]
+  }
+}
+

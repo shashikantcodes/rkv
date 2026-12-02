@@ -1,0 +1,70 @@
+{
+  "hero": {
+    "eyebrow": "Connect With RK VNEXA",
+    "headline": "Start a Structured Business Consultation",
+    "subtext": "Reach out to our advisory, funding facilitation, or cyber defense desks for tailored guidance, transparent timelines, and custom quotes."
+  },
+  "slaBadge": "Response within 24 business hours",
+  "emergencyCyberNote": {
+    "title": "Website Hacked or Urgent Security Incident?",
+    "description": "Select 'Cyber Security & Hack Recovery' in the form and mark your requirement as urgent for priority incident triage."
+  },
+  "categories": [
+    {
+      "id": "business-registration-mca",
+      "label": "Business Registration & MCA",
+      "sourceType": "service",
+      "navGroups": ["business-solutions", "legal-certifications"]
+    },
+    {
+      "id": "government-funding-schemes",
+      "label": "Government Funding & Schemes",
+      "sourceType": "scheme",
+      "includeSchemes": true,
+      "navGroups": ["finance-funding"]
+    },
+    {
+      "id": "cyber-security-hack-recovery",
+      "label": "Cyber Security & Hack Recovery",
+      "sourceType": "cyber-security",
+      "includeCyber": true
+    },
+    {
+      "id": "website-app-ai-automation",
+      "label": "Website, App & AI Automation",
+      "sourceType": "service",
+      "navGroups": ["technology-cyber"]
+    },
+    {
+      "id": "taxation-roc-compliance",
+      "label": "Taxation, ROC & Compliance",
+      "sourceType": "service",
+      "navGroups": ["business-solutions"]
+    },
+    {
+      "id": "general-business-consultation",
+      "label": "General Business Consultation",
+      "sourceType": "service",
+      "navGroups": ["growth-operations", "business-solutions"]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How quickly will the RK VNEXA team respond to my enquiry?",
+      "a": "Standard business, registration, and funding enquiries are answered within 24 business hours. Urgent cyber security and hack-recovery requests are prioritized for rapid triage."
+    },
+    {
+      "q": "Is the initial consultation free?",
+      "a": "Yes. Our initial discovery call to understand your entity structure, scheme eligibility, or technical scope is complimentary, followed by a transparent written quote."
+    },
+    {
+      "q": "Do you work with startups and MSMEs across all Indian states?",
+      "a": "Yes. Our digital-first compliance, funding DPR, software, and cyber security desks serve founders and enterprises pan-India."
+    },
+    {
+      "q": "How is my business and financial data protected?",
+      "a": "All client documents, pitch decks, financial statements, and security audit scopes are handled under strict confidentiality and never shared with unauthorized third parties."
+    }
+  ]
+}
+

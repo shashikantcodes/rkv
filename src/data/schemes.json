@@ -1,0 +1,340 @@
+[
+  {
+    "slug": "startup-india-seed-fund",
+    "title": "Startup India Seed Fund Scheme (SISFS)",
+    "category": "Startup Grants & Seed Capital",
+    "filterCategory": "startup-funding",
+    "authority": "DPIIT, Ministry of Commerce & Industry",
+    "maxBenefit": "Up to ₹50 Lakhs",
+    "targetAudience": "DPIIT-Recognized Early-Stage Startups",
+    "summary": "Financial assistance to early-stage startups for proof of concept, prototype development, product trials, market entry, and commercialization.",
+    "tags": ["DPIIT", "Seed Grant", "Convertible Debentures", "Prototype"],
+    "keyHighlights": [
+      "Up to ₹20 Lakhs as a grant for validation of Proof of Concept, prototype development, or product trials",
+      "Up to ₹50 Lakhs of investment for market entry, commercialization, or scaling through convertible debentures or debt-linked instruments",
+      "Disbursed through DPIIT-approved incubators across India",
+      "Designed to bridge the early-stage capital gap before angel or VC rounds"
+    ],
+    "eligibility": [
+      "Must be a DPIIT-recognized startup incorporated not more than 2 years ago at the time of application",
+      "Must have a business idea to develop a product or service with market fit, viable commercialization, and scope of scaling",
+      "Startup should be using technology in its core product/service, business model, or distribution",
+      "Should not have received more than ₹10 Lakhs of monetary support under any other Central or State Government scheme"
+    ],
+    "documentsRequired": [
+      "Certificate of Incorporation (Pvt Ltd / LLP / Partnership) & DPIIT Recognition Certificate",
+      "Detailed Pitch Deck covering problem, solution, market size, traction, and fund utilization",
+      "Founder KYC (PAN, Aadhaar) & shareholding pattern (at least 51% Indian promoter shareholding)",
+      "Bank statements, financial projections, and prototype/MVP demo links"
+    ],
+    "applicationProcess": [
+      { "step": "01", "title": "DPIIT & Eligibility Audit", "desc": "Verify DPIIT recognition, incorporation age, and promoter shareholding criteria." },
+      { "step": "02", "title": "Incubator Selection & Pitch Deck", "desc": "Shortlist up to 3 aligned incubators and craft a sharp, evaluation-ready pitch deck." },
+      { "step": "03", "title": "Portal Application Submission", "desc": "Submit complete application, fund utilization plan, and prototype details on the Startup India portal." },
+      { "step": "04", "title": "ISMC Evaluation & Pitching", "desc": "Prepare founders for the Incubator Seed Management Committee (ISMC) presentation." }
+    ],
+    "faqs": [
+      {
+        "q": "Is the ₹20 Lakh proof-of-concept support a non-repayable grant?",
+        "a": "Yes, subject to incubator milestones and scheme guidelines, up to ₹20 Lakhs can be sanctioned as a grant for PoC/prototype validation."
+      },
+      {
+        "q": "Does RK VNEXA guarantee SISFS selection?",
+        "a": "No. Selection is solely at the discretion of the respective Incubator Seed Management Committee (ISMC). We assist with DPIIT recognition, pitch decks, and application readiness."
+      }
+    ],
+    "officialNote": "RK VNEXA PRIVATE LIMITED provides DPIIT recognition, pitch deck preparation, and application documentation assistance. Final evaluation and fund sanction rest exclusively with DPIIT-empaneled incubators."
+  },
+  {
+    "slug": "cgtmse-credit-guarantee",
+    "title": "CGTMSE Credit Guarantee Scheme",
+    "category": "Collateral-Free MSME Credit",
+    "filterCategory": "msme-credit",
+    "authority": "Ministry of MSME & SIDBI (CGTMSE Trust)",
+    "maxBenefit": "Up to ₹5 Crore",
+    "targetAudience": "Micro & Small Enterprises (MSMEs)",
+    "summary": "Collateral-free term loans and working capital facilities backed by the Credit Guarantee Fund Trust for Micro and Small Enterprises.",
+    "tags": ["Collateral-Free", "MSME", "Working Capital", "Term Loan"],
+    "keyHighlights": [
+      "Credit guarantee cover for collateral-free loans up to ₹5 Crore",
+      "Covers both Term Loans (machinery, capex) and Working Capital (CC/OD) facilities",
+      "75% to 85% guarantee coverage for banks/NBFCs (higher cover for micro, women, and NER units)",
+      "Eliminates third-party guarantee or immovable property mortgage requirements"
+    ],
+    "eligibility": [
+      "New or existing Micro and Small Enterprises engaged in manufacturing or service activities",
+      "Valid Udyam MSME Registration Certificate",
+      "Viable business project with clean credit history (no willful default)",
+      "Credit facility must be routed through a CGTMSE Member Lending Institution (MLI)"
+    ],
+    "documentsRequired": [
+      "Udyam Registration Certificate & Business KYC (COI, GST, PAN)",
+      "Promoter KYC & Net Worth Statements",
+      "Detailed Project Report (DPR) & CMA Data with 3–5 year financial projections",
+      "Last 2 years ITRs, audited balance sheets, and 12 months bank statements"
+    ],
+    "applicationProcess": [
+      { "step": "01", "title": "Udyam & Credit Readiness Check", "desc": "Confirm MSME classification and review credit/banking ratios." },
+      { "step": "02", "title": "DPR & CMA Preparation", "desc": "Prepare bankable project report and Cash Credit / Term Loan projections." },
+      { "step": "03", "title": "MLI Bank/NBFC Submission", "desc": "Submit complete loan dossier to CGTMSE-empaneled partner lenders." },
+      { "step": "04", "title": "Appraisal & Guarantee Cover", "desc": "Support lender appraisal queries through sanction and CGTMSE cover issuance." }
+    ],
+    "faqs": [
+      {
+        "q": "Who applies for the CGTMSE guarantee cover?",
+        "a": "The lending bank or NBFC (MLI) applies to the CGTMSE Trust once your loan proposal is appraised and sanctioned."
+      },
+      {
+        "q": "Are retail traders eligible under CGTMSE?",
+        "a": "Yes, retail and wholesale trade activities are eligible under updated CGTMSE guidelines subject to lender policy."
+      }
+    ],
+    "officialNote": "RK VNEXA PRIVATE LIMITED is not a bank or NBFC. We assist MSMEs with Udyam registration, DPR/CMA preparation, and documentation facilitation with partner lending institutions."
+  },
+  {
+    "slug": "pmegp-subsidy-scheme",
+    "title": "PMEGP Manufacturing & Service Subsidy",
+    "category": "Capital Subsidy",
+    "filterCategory": "subsidies",
+    "authority": "Ministry of MSME (Implemented by KVIC)",
+    "maxBenefit": "Up to 35% Subsidy (Max ₹50L Project)",
+    "targetAudience": "New Micro Enterprises & Entrepreneurs",
+    "summary": "Prime Minister's Employment Generation Programme offering margin money subsidies for setting up new manufacturing and service units.",
+    "tags": ["Subsidy", "Manufacturing", "Service Sector", "KVIC"],
+    "keyHighlights": [
+      "15% to 35% margin money subsidy on project cost depending on category and urban/rural location",
+      "Maximum project cost up to ₹50 Lakhs for manufacturing and ₹20 Lakhs for service sector",
+      "Only 5% to 10% own contribution required from the beneficiary",
+      "Balance 60%–80% financed as term loan/working capital by banks"
+    ],
+    "eligibility": [
+      "Any individual above 18 years of age setting up a new micro-enterprise",
+      "At least 8th pass educational qualification for projects above ₹10 Lakhs (manufacturing) or ₹5 Lakhs (services)",
+      "Only for new projects; existing units that have already availed govt subsidy are not eligible",
+      "One person from one family is eligible under the scheme"
+    ],
+    "documentsRequired": [
+      "Aadhaar Card, PAN Card, Photograph & Educational Qualification Certificate",
+      "Caste / Special Category Certificate (SC/ST/OBC/Women/Ex-Servicemen) if applicable",
+      "Rural Area Certificate (if applying under rural 25%/35% subsidy slab)",
+      "Detailed Project Report (DPR) with machinery/equipment quotations"
+    ],
+    "applicationProcess": [
+      { "step": "01", "title": "Project Cost & Subsidy Mapping", "desc": "Structure project cost, own contribution, and applicable subsidy slab." },
+      { "step": "02", "title": "DPR & KVIC Portal Filing", "desc": "Draft compliant DPR and submit application on the official PMEGP e-Portal." },
+      { "step": "03", "title": "Bank Appraisal & Sanction", "desc": "Coordinate with the selected financing bank branch for loan sanction." },
+      { "step": "04", "title": "EDP Training & Subsidy Claim", "desc": "Complete mandatory EDP training and track margin money subsidy lock-in." }
+    ],
+    "faqs": [
+      {
+        "q": "When is the PMEGP subsidy credited?",
+        "a": "After loan sanction and first disbursement, the margin money subsidy is claimed by the bank and kept in a TDR/subsidy reserve for a 3-year lock-in period before adjustment."
+      }
+    ],
+    "officialNote": "RK VNEXA provides DPR preparation and PMEGP portal documentation assistance. Loan sanction and subsidy release are governed by KVIC and the financing bank."
+  },
+  {
+    "slug": "mudra-yojana-pmmy",
+    "title": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "category": "Micro & Small Business Loans",
+    "filterCategory": "msme-credit",
+    "authority": "MUDRA / Ministry of Finance, Govt. of India",
+    "maxBenefit": "Up to ₹20 Lakhs (Tarun Plus)",
+    "targetAudience": "Non-Corporate Small Business Sector",
+    "summary": "Accessible institutional finance categorized under Shishu, Kishore, and Tarun tiers for income-generating micro-enterprises.",
+    "tags": ["Micro-Finance", "Shishu-Kishore-Tarun", "Zero Collateral"],
+    "keyHighlights": [
+      "Shishu: Loans up to ₹50,000 for micro start-ups",
+      "Kishore: Loans from ₹50,001 to ₹5 Lakhs for growing units",
+      "Tarun & Tarun Plus: Loans from ₹5 Lakhs up to ₹20 Lakhs (for repeat borrowers with clean repayment)",
+      "No collateral security required by banks/NBFCs/MFIs"
+    ],
+    "eligibility": [
+      "Indian citizen with a viable non-farm income-generating business plan",
+      "Manufacturing, trading, service sector, or allied agricultural activities",
+      "Clean credit track record with no existing bank defaults"
+    ],
+    "documentsRequired": [
+      "Identity & Address Proof (Aadhaar, PAN, Voter ID)",
+      "Business registration / Trade License / Udyam Certificate",
+      "6 months bank statement & quotations for equipment/stock",
+      "Brief business profile and projected cash flows"
+    ],
+    "applicationProcess": [
+      { "step": "01", "title": "Tier Assessment", "desc": "Determine Shishu, Kishore, or Tarun eligibility based on business vintage and need." },
+      { "step": "02", "title": "Document & Profile Packaging", "desc": "Organize KYC, Udyam, and cash-flow summary for JanSamarth / bank submission." },
+      { "step": "03", "title": "Lender Submission", "desc": "Submit via JanSamarth portal or partner scheduled commercial banks." },
+      { "step": "04", "title": "Verification & Disbursement", "desc": "Support bank field verification through sanction." }
+    ],
+    "faqs": [
+      {
+        "q": "Is there any government subsidy under MUDRA Yojana?",
+        "a": "MUDRA is a collateral-free loan scheme, not a capital subsidy scheme. However, interest subvention or state incentives may apply in specific cases."
+      }
+    ],
+    "officialNote": "RK VNEXA is not a bank or direct lender. We assist micro-enterprises with documentation and JanSamarth/lender application readiness."
+  },
+  {
+    "slug": "stand-up-india",
+    "title": "Stand-Up India Scheme",
+    "category": "Greenfield Enterprise Finance",
+    "filterCategory": "msme-credit",
+    "authority": "Department of Financial Services, Ministry of Finance",
+    "maxBenefit": "₹10 Lakhs to ₹1 Crore",
+    "targetAudience": "Women & SC/ST Entrepreneurs",
+    "summary": "Facilitating bank loans for setting up greenfield enterprises in manufacturing, services, or trading sectors.",
+    "tags": ["Greenfield", "Women Entrepreneurs", "Composite Loan"],
+    "keyHighlights": [
+      "Composite loans (Term Loan + Working Capital) between ₹10 Lakhs and ₹1 Crore",
+      "Covers up to 85% of the project cost (with borrower margin as low as 10% when converged with eligible subsidies)",
+      "Repayment tenure up to 7 years with a maximum moratorium of 18 months",
+      "Specifically empowers Women and SC/ST first-time greenfield entrepreneurs"
+    ],
+    "eligibility": [
+      "SC/ST and/or Women entrepreneurs aged 18 years and above",
+      "Applicable only for greenfield (first-time) projects in manufacturing, services, or trading",
+      "In non-individual enterprises, at least 51% shareholding and controlling stake must be held by an SC/ST or Woman entrepreneur"
+    ],
+    "documentsRequired": [
+      "Promoter KYC, Category Certificate (if applicable), and Address Proof",
+      "Certificate of Incorporation / Partnership Deed showing ≥51% qualifying stake",
+      "Detailed Project Report (DPR), land/premises lease, and machinery quotes",
+      "Udyam Registration and promoter net worth statement"
+    ],
+    "applicationProcess": [
+      { "step": "01", "title": "Greenfield & Stake Verification", "desc": "Confirm greenfield status and ≥51% shareholding compliance." },
+      { "step": "02", "title": "Composite DPR Preparation", "desc": "Build detailed term-loan + working-capital financial projections." },
+      { "step": "03", "title": "Portal & Bank Filing", "desc": "Apply via Stand-Up India / JanSamarth portal and designated bank branch." },
+      { "step": "04", "title": "Credit Appraisal Support", "desc": "Assist with bank queries and RuPay / CGTMSE convergence." }
+    ],
+    "faqs": [
+      {
+        "q": "What does a greenfield project mean?",
+        "a": "It refers to the first-time venture of the beneficiary in the manufacturing, services, or trading sector."
+      }
+    ],
+    "officialNote": "RK VNEXA assists with eligibility review, DPR preparation, and portal documentation. Loan approval is solely at the discretion of scheduled commercial banks."
+  },
+  {
+    "slug": "pmfme-food-processing",
+    "title": "PMFME Food Processing Subsidy",
+    "category": "Sector-Specific Subsidy",
+    "filterCategory": "subsidies",
+    "authority": "Ministry of Food Processing Industries (MoFPI)",
+    "maxBenefit": "35% Credit-Linked Capital Subsidy",
+    "targetAudience": "Food Processing MSMEs & FPOs",
+    "summary": "Financial, technical, and business support for upgrading existing micro food processing enterprises and branding/marketing.",
+    "tags": ["Food Processing", "FSSAI", "Capital Subsidy", "ODOP"],
+    "keyHighlights": [
+      "35% credit-linked capital subsidy on eligible project cost up to a maximum ceiling of ₹10 Lakhs per unit",
+      "Beneficiary contribution minimum 10%, balance financed via bank loan",
+      "Supports machinery upgradation, packaging, cold storage, and One District One Product (ODOP) units",
+      "Additional support for branding, marketing, and FSSAI/Udyam compliance"
+    ],
+    "eligibility": [
+      "Existing or new micro food processing enterprises (Proprietorship, Partnership, FPOs, SHGs, Cooperatives)",
+      "Applicant must be 18+ years with ownership/lease rights over the processing premises",
+      "FSSAI registration/license and Udyam registration (we assist with obtaining both)"
+    ],
+    "documentsRequired": [
+      "Applicant KYC, Udyam Registration, and FSSAI Registration/License",
+      "Detailed Project Report (DPR) & Plant/Machinery Quotations",
+      "Premises ownership or long-term rent/lease agreement",
+      "Last 12 months bank statement and electricity bill"
+    ],
+    "applicationProcess": [
+      { "step": "01", "title": "ODOP & FSSAI Readiness", "desc": "Align product with district ODOP guidelines and secure FSSAI/Udyam." },
+      { "step": "02", "title": "DPR & Machinery Costing", "desc": "Prepare MoFPI-compliant DPR with GST-billed equipment quotes." },
+      { "step": "03", "title": "PMFME Portal Submission", "desc": "Submit online application with District Resource Person (DRP) coordination." },
+      { "step": "04", "title": "Bank Sanction & Subsidy Release", "desc": "Track bank loan appraisal and 35% subsidy credit." }
+    ],
+    "faqs": [
+      {
+        "q": "Can a new food processing startup apply under PMFME?",
+        "a": "Yes, new micro-enterprises are eligible, with priority often given to ODOP-aligned products."
+      }
+    ],
+    "officialNote": "RK VNEXA assists with FSSAI/Udyam compliance, DPR drafting, and PMFME portal filing. Subsidy approval is governed by MoFPI and state nodal agencies."
+  },
+  {
+    "slug": "state-msme-subsidies",
+    "title": "State Industrial & MSME Subsidies",
+    "category": "Regional Incentives",
+    "filterCategory": "subsidies",
+    "authority": "State Industries & Commerce Departments",
+    "maxBenefit": "Interest, Power & SGST Reimbursements",
+    "targetAudience": "Registered Manufacturing & IT Units",
+    "summary": "Tailored state-level capital subsidies, stamp duty exemptions, and interest subvention assistance across Indian industrial corridors.",
+    "tags": ["State Policy", "SGST Refund", "Interest Subvention"],
+    "keyHighlights": [
+      "Capital investment subsidies ranging from 15% to 35% under state industrial policies",
+      "Interest subvention (4%–7% p.a.) on term loans for plant & machinery",
+      "Stamp duty & electricity duty exemptions for new industrial/IT units",
+      "Net SGST reimbursement and patent/ISO quality certification reimbursements"
+    ],
+    "eligibility": [
+      "Registered MSME or industrial unit operating within the respective state policy window",
+      "Valid Udyam Registration, GSTIN, and Date of Commercial Production (DoCP) records",
+      "Timely filing of Eligibility Certificate (EC) within state-mandated deadlines"
+    ],
+    "documentsRequired": [
+      "Udyam Certificate, COI, GST Registration & Term Loan Sanction Letter",
+      "CA-certified Fixed Capital Investment (FCI) statement & machinery invoices",
+      "Electricity connection proof, Factory/Pollution NOC, and DoCP proof"
+    ],
+    "applicationProcess": [
+      { "step": "01", "title": "State Policy Mapping", "desc": "Identify all applicable capital, interest, power, and SGST incentives in your state." },
+      { "step": "02", "title": "Investment & CA Certification", "desc": "Compile machinery/capex invoices and obtain CA-certified FCI reports." },
+      { "step": "03", "title": "Single-Window Portal Filing", "desc": "File Eligibility Certificate and annual reimbursement claims on the state portal." },
+      { "step": "04", "title": "DIC / Nodal Follow-up", "desc": "Handle DIC inspection queries through incentive disbursement." }
+    ],
+    "faqs": [
+      {
+        "q": "Is there a deadline after starting production to claim state subsidies?",
+        "a": "Yes, most states require filing within 6 to 12 months from the Date of Commercial Production (DoCP), so early assessment is critical."
+      }
+    ],
+    "officialNote": "RK VNEXA provides policy assessment and claim documentation assistance. Incentive approvals are subject to respective State Directorate of Industries norms."
+  },
+  {
+    "slug": "gem-portal-assistance",
+    "title": "GeM Portal Seller Registration & Bidding",
+    "category": "Government Procurement",
+    "filterCategory": "procurement",
+    "authority": "Government e-Marketplace (GeM), Ministry of Commerce",
+    "maxBenefit": "Direct Govt & PSU Market Access",
+    "targetAudience": "MSMEs, OEMs & Service Providers",
+    "summary": "Complete vendor onboarding, catalog listing, OEM panel verification, and tender participation support on Government e-Marketplace.",
+    "tags": ["GeM", "Govt Tenders", "PSU Supply", "MSME Preference"],
+    "keyHighlights": [
+      "Direct access to Central/State Ministries, PSUs, Defence, and Municipal procurement",
+      "EMD exemption and 25% mandatory procurement preference benefits for registered MSEs",
+      "Complete Seller Account setup, Caution Money configuration, and Udyam/Startup India linking",
+      "OEM Brand Approval, Vendor Assessment (QCI), and L1/Bid participation support"
+    ],
+    "eligibility": [
+      "Active Indian business (Proprietorship, Partnership, LLP, or Pvt Ltd)",
+      "Valid PAN, Aadhaar-linked mobile of authorized signatory, and active Bank Account",
+      "GSTIN (mandatory for turnover above threshold or specific categories) & Udyam Certificate for MSE benefits"
+    ],
+    "documentsRequired": [
+      "PAN, Aadhaar, Email, and Mobile of Authorized Signatory",
+      "Business Incorporation / Udyam / GST Certificate & Cancelled Cheque",
+      "Last 3 years ITRs (for turnover verification in bids)",
+      "Trademark / Authorization Letter & Product Catalog specs (for OEM/Reseller)"
+    ],
+    "applicationProcess": [
+      { "step": "01", "title": "Seller Profile & Caution Money", "desc": "Create GeM seller ID, link Udyam/DPIIT, and activate Caution Money account." },
+      { "step": "02", "title": "OEM & Catalog Onboarding", "desc": "Apply for OEM brand approval or reseller authorization and upload compliant listings." },
+      { "step": "03", "title": "Vendor Assessment & Compliance", "desc": "Coordinate QCI Vendor Assessment where required for OEM status." },
+      { "step": "04", "title": "Tender Search & Bid Submission", "desc": "Identify relevant GeM bids/BOQs and prepare technical & financial bid dossiers." }
+    ],
+    "faqs": [
+      {
+        "q": "Do MSMEs get EMD exemption on GeM tenders?",
+        "a": "Yes, MSEs with valid Udyam registration and DPIIT startups generally qualify for Earnest Money Deposit (EMD) exemptions as per GeM General Terms."
+      }
+    ],
+    "officialNote": "RK VNEXA assists with GeM onboarding, catalog listing, and tender documentation. Bid awards are decided solely by the respective government buyer."
+  }
+]

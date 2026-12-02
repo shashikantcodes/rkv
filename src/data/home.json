@@ -1,0 +1,112 @@
+{
+  "hero": {
+    "eyebrow": "MCA-Driven Startup & Enterprise Partner",
+    "headline": "Institutional Infrastructure for Modern Business & Cyber Resilience",
+    "subheadline": "From company incorporation, regulatory compliance, and government funding facilitation to enterprise software, AI automation, and 24/7 cyber security — engineered under one roof.",
+    "primaryCta": {
+      "label": "Explore Funding & Services",
+      "href": "/schemes"
+    },
+    "secondaryCta": {
+      "label": "Book Free Consultation",
+      "href": "/contact"
+    },
+    "stats": [
+      { "value": "21+", "label": "Service Divisions" },
+      { "value": "150+", "label": "Business Solutions" },
+      { "value": "100%", "label": "End-to-End Compliance" },
+      { "value": "24/7", "label": "Cyber Security" }
+    ]
+  },
+  "trustMarquee": [
+    "MCA Registrations",
+    "Startup India & DPIIT",
+    "CGTMSE Credit Guarantee",
+    "ISO Certifications",
+    "VAPT & Cyber Security",
+    "AI & Workflow Automation",
+    "Virtual CFO Services",
+    "GeM Portal Registration",
+    "PMEGP & MUDRA Facilitation",
+    "Trademark & IP Protection"
+  ],
+  "serviceDivisionsSection": {
+    "eyebrow": "21 Specialized Divisions",
+    "title": "Comprehensive Business & Technology Architecture",
+    "subtitle": "Explore our structured service verticals built to launch, fund, scale, and safeguard startups, MSMEs, and enterprises.",
+    "categories": [
+      { "id": "all", "label": "All Divisions" },
+      { "id": "business-solutions", "label": "Business Solutions" },
+      { "id": "legal-certifications", "label": "Legal & Certifications" },
+      { "id": "finance-funding", "label": "Finance & Funding" },
+      { "id": "technology-cyber", "label": "Tech & Cyber" },
+      { "id": "growth-operations", "label": "Growth & Ops" }
+    ]
+  },
+  "cyberSpotlight": {
+    "eyebrow": "Division 21 — Cyber Defense Unit",
+    "title": "Zero-Compromise Cyber Security & Emergency Hack Recovery",
+    "subtitle": "Protect your digital infrastructure with rapid incident response, deep vulnerability audits, and continuous server hardening.",
+    "ctaLabel": "Explore Cyber Security Unit",
+    "ctaHref": "/cyber-security",
+    "secondaryCtaLabel": "Request Emergency Audit",
+    "secondaryCtaHref": "/contact",
+    "highlights": [
+      {
+        "title": "Website Hack Recovery & Emergency Response",
+        "description": "Immediate containment, backdoor eradication, blacklisting removal, and clean restoration for compromised web properties.",
+        "badge": "Rapid Response"
+      },
+      {
+        "title": "VAPT & Penetration Testing",
+        "description": "Comprehensive Vulnerability Assessment and Penetration Testing across web apps, cloud infrastructure, and enterprise networks.",
+        "badge": "OWASP Aligned"
+      },
+      {
+        "title": "Web & Mobile App Bug Testing",
+        "description": "Deep source-level and runtime security testing to uncover authentication flaws, logic bugs, and injection vectors before launch.",
+        "badge": "Pre-Release QA"
+      },
+      {
+        "title": "API & Server Hardening",
+        "description": "Malware & ransomware removal, SSL/TLS enforcement, WAF/firewall configuration, and 24/7 continuous security monitoring.",
+        "badge": "24/7 Hardening"
+      }
+    ]
+  },
+  "fundingPreview": {
+    "eyebrow": "Capital & Policy Facilitation",
+    "title": "Government Funding Schemes, Subsidies & Grants",
+    "subtitle": "Structured eligibility assessment, project report preparation, and application assistance across flagship central and state schemes.",
+    "ctaLabel": "View All Schemes & Grants",
+    "ctaHref": "/schemes"
+  },
+  "whyChooseUs": {
+    "eyebrow": "Execution Methodology",
+    "title": "Structured 4-Stage Enterprise Delivery",
+    "subtitle": "Every engagement follows a transparent, audit-ready workflow designed for speed, regulatory accuracy, and measurable outcomes.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Discovery & MCA Audit",
+        "description": "We evaluate your corporate structure, compliance standing, funding eligibility, and technical security posture to establish a clear baseline."
+      },
+      {
+        "step": "02",
+        "title": "Strategy & Documentation",
+        "description": "Our specialists prepare investor-grade project reports, legal filings, financial models, and technical blueprints tailored to your goals."
+      },
+      {
+        "step": "03",
+        "title": "Execution & Filing",
+        "description": "Authorized professionals execute regulatory filings, scheme submissions, software builds, or VAPT security audits with strict milestone tracking."
+      },
+      {
+        "step": "04",
+        "title": "Growth & Security Support",
+        "description": "Ongoing compliance monitoring, Virtual CFO oversight, AI workflow scaling, and 24/7 cyber defense keep your business resilient."
+      }
+    ]
+  }
+}
+

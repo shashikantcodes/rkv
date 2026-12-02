@@ -1,0 +1,66 @@
+{
+  "lastUpdated": "December 2026",
+  "privacyPolicy": {
+    "eyebrow": "Legal & Data Protection",
+    "title": "Privacy Policy",
+    "intro": "RK VNEXA PRIVATE LIMITED ('RK VNEXA', 'we', 'our', or 'us') respects your privacy and is committed to protecting the business, personal, and technical information you share with us through our website and consultation channels.",
+    "sections": [
+      {
+        "title": "1. Information We Collect",
+        "body": "When you submit an enquiry, request a consultation, or engage our services, we may collect your full name, business email address, phone number, company or startup name, service/scheme interest, and brief project requirements. For active engagements, necessary KYC, incorporation, financial, or authorized technical asset details are collected securely."
+      },
+      {
+        "title": "2. How We Use Your Information",
+        "body": "Your information is used solely to respond to your consultation requests, assess eligibility for business registrations or government schemes, coordinate with authorised CA/CS/legal or banking partners (with your consent), deliver technology or cyber security audits, and maintain statutory records."
+      },
+      {
+        "title": "3. Data Sharing & Third-Party Partners",
+        "body": "We do not sell, rent, or trade your personal or corporate data. Information is shared strictly on a need-to-know basis with qualified professionals (CA, CS, IP attorneys, accredited ISO auditors) or partner financial institutions solely to fulfill the specific service you have requested."
+      },
+      {
+        "title": "4. Cyber Security & Confidentiality",
+        "body": "All VAPT, source-code, server, and incident-recovery engagements are governed by strict confidentiality and written Rules of Engagement. We employ industry-standard encryption and access controls to safeguard client records."
+      },
+      {
+        "title": "5. Cookies & Analytics",
+        "body": "Our platform is engineered for minimal footprint and zero-lag performance. Essential technical logs may be recorded by our hosting infrastructure to ensure security, prevent spam/abuse, and maintain uptime."
+      },
+      {
+        "title": "6. Your Rights & Contact",
+        "body": "You may request access to, correction of, or deletion of your submitted contact information by writing to connect@rkvnexa.com, subject to applicable Indian statutory retention requirements."
+      }
+    ]
+  },
+  "terms": {
+    "eyebrow": "Terms & Regulatory Disclosures",
+    "title": "Terms, Conditions & Compliance Disclaimer",
+    "intro": "By accessing or using the RK VNEXA PRIVATE LIMITED website and consultation services, you agree to the following terms, scope boundaries, and statutory disclaimers.",
+    "sections": [
+      {
+        "title": "1. Nature of Services & Facilitation Role",
+        "body": "RK VNEXA PRIVATE LIMITED provides business consultancy, documentation assistance, technology engineering, cyber security testing, and facilitation services across 21 specialized divisions. We act as an advisory and facilitation platform."
+      },
+      {
+        "title": "2. Regulated Professional Services",
+        "body": "Regulated Chartered Accountancy (CA), Company Secretary (CS), statutory audit, legal representation, tax representation, and accredited certification work is executed strictly through appropriately qualified and authorised independent professionals."
+      },
+      {
+        "title": "3. Non-Lender & No-Guarantee Disclosure",
+        "body": "RK VNEXA PRIVATE LIMITED is NOT a bank, Non-Banking Financial Company (NBFC), or government body, and is not a direct lender. We do not guarantee loan sanctions, credit limits, government grants, capital subsidies, investor funding, trademark registrations, or regulatory approvals. Final decisions rest solely with the respective banks, NBFCs, ministries, incubators, or statutory authorities."
+      },
+      {
+        "title": "4. Cyber Security & Ethical Hacking Authorization",
+        "body": "Vulnerability Assessment, Penetration Testing (VAPT), bug testing, and hack recovery services are performed exclusively on digital assets owned by the client or where the client provides explicit written authorization. Unauthorized testing of third-party systems is strictly prohibited."
+      },
+      {
+        "title": "5. Fees, Statutory Charges & Timelines",
+        "body": "All timelines stated on this website are indicative estimates. Government filing fees, stamp duties, bank processing charges, and accredited audit fees are payable at actuals unless explicitly bundled in a written engagement proposal."
+      },
+      {
+        "title": "6. Governing Law",
+        "body": "These terms are governed by the laws of India. Any disputes arising from the use of this platform or our services shall be subject to the exclusive jurisdiction of competent courts in India."
+      }
+    ]
+  }
+}
+

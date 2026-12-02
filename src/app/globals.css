@@ -1,26 +1,164 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Primary Brand Colors (Metallic Grey / Silver from Logo) */
+  --color-primary: #64748b;          /* Slate Metallic Grey */
+  --color-primary-light: #cbd5e1;    /* Silver Highlight */
+  --color-primary-dark: #334155;     /* Deep Gunmetal Grey */
+
+  /* Secondary Brand Colors (Metallic Gold / Yellow from Logo) */
+  --color-secondary: #d4af37;        /* Rich Metallic Gold */
+  --color-secondary-light: #f2c94c;  /* Bright Gold / Yellow Accent */
+  --color-secondary-dark: #a67c00;   /* Deep Antique Gold */
+
+  /* Surfaces & Backgrounds */
+  --color-bg-dark: #06081f;          /* Deep Midnight Navy (Logo Background) */
+  --color-bg-dark-card: #0d1230;     /* Elevated Dark Surface */
+  --color-bg-light: #f8fafc;         /* Crisp Enterprise Off-White */
+  --color-bg-white: #ffffff;         /* Pure White Surface */
+
+  /* Text Colors */
+  --color-text-primary: #0f172a;     /* Dark Slate for light sections */
+  --color-text-secondary: #475569;   /* Muted Grey for body text */
+  --color-text-on-dark: #f1f5f9;     /* Crisp Silver-White on dark */
+  --color-text-muted-dark: #94a3b8;  /* Muted Silver on dark */
+
+  /* Borders & Glass */
+  --color-border-light: #e2e8f0;
+  --color-border-dark: rgba(203, 213, 225, 0.14);
+  --color-gold-glow: rgba(212, 175, 55, 0.18);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--color-primary);
+  --color-primary-light: var(--color-primary-light);
+  --color-primary-dark: var(--color-primary-dark);
+
+  --color-secondary: var(--color-secondary);
+  --color-secondary-light: var(--color-secondary-light);
+  --color-secondary-dark: var(--color-secondary-dark);
+
+  --color-bg-dark: var(--color-bg-dark);
+  --color-bg-dark-card: var(--color-bg-dark-card);
+  --color-bg-light: var(--color-bg-light);
+  --color-bg-white: var(--color-bg-white);
+
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-on-dark: var(--color-text-on-dark);
+  --color-text-muted-dark: var(--color-text-muted-dark);
+
+  --color-border-light: var(--color-border-light);
+  --color-border-dark: var(--color-border-dark);
+  --color-gold-glow: var(--color-gold-glow);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: auto;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-on-dark);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Architectural Grid Background */
+.bg-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(203, 213, 225, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(203, 213, 225, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-arch-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Metallic Brand Gradients */
+.text-gold-gradient {
+  background: linear-gradient(135deg, var(--color-secondary-light) 0%, var(--color-secondary) 55%, var(--color-secondary-dark) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-silver-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, var(--color-primary-light) 60%, var(--color-primary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Pure CSS Infinite Marquee (Zero JS Lag) */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Pure CSS Cyber Scan Line */
+@keyframes cyber-scan {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(450%);
+    opacity: 0;
+  }
+}
+
+.animate-cyber-scan {
+  animation: cyber-scan 5.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary-dark);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-secondary);
 }

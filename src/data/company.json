@@ -1,0 +1,42 @@
+{
+  "name": "RK VNEXA PRIVATE LIMITED",
+  "shortName": "RK VNEXA",
+  "tagline": "Building Tomorrow's Business Today",
+  "director": "Kirtiman Malsaria",
+  "positioning": "A business solutions platform supporting entrepreneurs, startups, MSMEs and established businesses through consultancy, registration and compliance assistance, finance facilitation, cyber security, technology, marketing and operational support.",
+  "contact": {
+    "email": "connect@rkvnexa.com",
+    "phone": "+91 98750 05715",
+    "address": "51/88 Sanganer, Pratap Nagar, Pratap Nagar Housing Board, Jaipur – 302033, Rajasthan, India",
+    "hours": "Mon – Sat, 9:30 AM – 6:30 PM IST",
+    "offices": [
+      {
+        "type": "Head Office",
+        "city": "Jaipur, Rajasthan",
+        "address": "51/88 Sanganer, Pratap Nagar, Pratap Nagar Housing Board, Jaipur – 302033, Rajasthan, India"
+      },
+      {
+        "type": "Regional Office",
+        "city": "Hyderabad, Telangana",
+        "address": "RR Heights, Balkampet Rd, East Srinivas Nagar Colony, Srinivasa Nagar, Ameerpet, Hyderabad, Telangana 500038, India"
+      },
+      {
+        "type": "Regional Office",
+        "city": "Nagaon, Assam",
+        "address": "Dhing Road, Near Christ Jyoti School, Nagaon, Assam – 782002, India"
+      },
+      {
+        "type": "Regional Office",
+        "city": "Mathura, Uttar Pradesh",
+        "address": "Mathura, Uttar Pradesh – 281003, India"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Need help with your business?",
+    "subtext": "Connect with RK VNEXA for business solutions, professional assistance and technology support.",
+    "primaryButton": "Get Free Consultation",
+    "secondaryButton": "Explore All Divisions"
+  },
+  "complianceDisclaimer": "RK VNEXA PRIVATE LIMITED provides business consultancy, documentation assistance, technology, and facilitation services. Regulated CA, CS, legal, tax, and certification work is executed through appropriately qualified and authorised professionals. We are not a bank, NBFC, or direct lender, and we do not guarantee loans, government grants, subsidies, or regulatory approvals."
+}

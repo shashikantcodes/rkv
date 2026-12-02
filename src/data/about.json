@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "eyebrow": "About RK VNEXA PRIVATE LIMITED",
+    "headline": "Building Tomorrow's Business Today",
+    "subtext": "An MCA-driven startup, MSME, and enterprise solutions platform uniting regulatory compliance, government funding facilitation, cyber security, and modern digital engineering."
+  },
+  "metrics": [
+    { "value": "21+", "label": "Specialized Divisions" },
+    { "value": "150+", "label": "Business & Tech Solutions" },
+    { "value": "8+", "label": "Flagship Govt Schemes" },
+    { "value": "24/7", "label": "Cyber Defense Readiness" }
+  ],
+  "overview": {
+    "eyebrow": "Who We Are",
+    "title": "Unified Institutional Infrastructure for Modern Ventures",
+    "paragraphs": [
+      "RK VNEXA PRIVATE LIMITED is a corporate, startup, and MSME solutions platform built to simplify how businesses launch, formalize, secure capital, and scale in India's evolving regulatory and digital economy.",
+      "Across 21 structured divisions—spanning Business Consultancy, MCA Company Incorporation, Taxation & Virtual CFO, Intellectual Property, ISO Certifications, Government Funding & Loans, Web/App & AI Automation, Cyber Security & VAPT, and Business Operations—we eliminate the friction of coordinating disconnected vendors.",
+      "Whether guiding a first-time founder through DPIIT Startup India recognition and Seed Fund readiness, preparing bankable CGTMSE or PMEGP project reports for an MSME, or hardening enterprise servers against cyber threats, our delivery model prioritizes clarity, speed, and compliance integrity."
+    ]
+  },
+  "leadership": {
+    "eyebrow": "Executive Leadership",
+    "name": "Kirtiman Malsaria",
+    "role": "Director, RK VNEXA PRIVATE LIMITED",
+    "initials": "KM",
+    "statement": "Indian entrepreneurs and MSMEs deserve institutional-grade guidance without fragmented bureaucracy. At RK VNEXA, our mission is to bridge regulatory precision, transparent government funding facilitation, and resilient cyber-secure technology so founders can focus on building enduring enterprises.",
+    "focusAreas": [
+      "MCA Corporate Structuring & Governance",
+      "Startup & MSME Capital Facilitation",
+      "Cyber-Resilient Digital Transformation"
+    ]
+  },
+  "missionVision": {
+    "mission": {
+      "title": "Our Mission",
+      "description": "To empower startups, MSMEs, and growing enterprises with accessible, transparent, and audit-ready consultancy, compliance coordination, funding facilitation, and cyber-secure technology solutions under one roof."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To become India's most trusted single-window business and technology partner—recognized for regulatory accuracy, ethical cyber defense, and measurable founder outcomes."
+    }
+  },
+  "pillars": [
+    {
+      "code": "01",
+      "title": "Regulatory Precision",
+      "description": "Structured MCA, GST, ROC, and statutory workflows executed with qualified CA, CS, and legal professionals."
+    },
+    {
+      "code": "02",
+      "title": "Funding & Growth Focus",
+      "description": "Bankable DPRs, CMA data, pitch decks, and eligibility mapping for Startup India, CGTMSE, PMEGP, MUDRA, and VC readiness."
+    },
+    {
+      "code": "03",
+      "title": "Cyber-Resilient Tech",
+      "description": "High-performance web, mobile, and AI automation backed by OWASP-aligned VAPT and 24/7 emergency hack recovery."
+    },
+    {
+      "code": "04",
+      "title": "Transparent Facilitation",
+      "description": "Clear scope, realistic timelines, and honest regulatory disclosures—zero false promises or hidden procedural fees."
+    }
+  ],
+  "governanceNote": {
+    "title": "Compliance & Governance Framework",
+    "description": "RK VNEXA PRIVATE LIMITED operates strictly as a business consultancy, documentation, technology, and facilitation platform. All regulated Chartered Accountancy (CA), Company Secretary (CS), statutory tax, legal representation, and accredited certification audits are executed through appropriately qualified and authorised professionals. We are not a bank, NBFC, or government authority, and we never guarantee loans, grants, subsidies, or regulatory approvals."
+  }
+}
+

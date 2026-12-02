@@ -1,0 +1,446 @@
+[
+  {
+    "id": 1,
+    "slug": "business-consultancy-advisory",
+    "navGroup": "business-solutions",
+    "title": "Business Consultancy & Advisory",
+    "shortDescription": "Strategic business setup, feasibility studies, project reports, operational consulting, and growth advisory.",
+    "icon": "Briefcase",
+    "services": [
+      { "slug": "business-setup", "name": "Business Setup", "shortDesc": "End-to-end structuring and launch roadmap for new ventures." },
+      { "slug": "business-planning", "name": "Business Planning", "shortDesc": "Actionable multi-year business plans for internal and institutional use." },
+      { "slug": "business-strategy", "name": "Business Strategy", "shortDesc": "Competitive positioning, market entry, and sustainable growth strategy." },
+      { "slug": "business-model-development", "name": "Business Model Development", "shortDesc": "Unit economics, revenue architecture, and scalable operating models." },
+      { "slug": "market-research", "name": "Market Research", "shortDesc": "Industry sizing, competitor benchmarking, and demand validation." },
+      { "slug": "feasibility-study", "name": "Feasibility Study", "shortDesc": "Technical, operational, and financial viability assessments." },
+      { "slug": "project-report-preparation", "name": "Project Report Preparation", "shortDesc": "Bankable DPRs for institutional finance and subsidy applications." },
+      { "slug": "financial-planning", "name": "Financial Planning", "shortDesc": "Capital allocation, runway planning, and financial projections." },
+      { "slug": "business-expansion", "name": "Business Expansion", "shortDesc": "Geographic scaling, franchise frameworks, and capacity expansion." },
+      { "slug": "startup-advisory", "name": "Startup Advisory", "shortDesc": "Founder mentorship on incorporation, equity, and go-to-market." },
+      { "slug": "process-consulting", "name": "Process Consulting", "shortDesc": "SOP design and workflow optimization for operational efficiency." },
+      { "slug": "operational-management", "name": "Operational Management", "shortDesc": "Day-to-day execution governance and KPI tracking frameworks." },
+      { "slug": "strategic-partnership", "name": "Strategic Partnership", "shortDesc": "Joint venture structuring, vendor alliances, and B2B partnerships." }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "company-business-registration",
+    "navGroup": "business-solutions",
+    "title": "Company & Business Registration",
+    "shortDescription": "Seamless MCA incorporations, DPIIT Startup India recognition, Udyam MSME, and foundational registrations.",
+    "icon": "Building2",
+    "services": [
+      { "slug": "private-limited-company", "name": "Private Limited Company Registration", "shortDesc": "Complete SPICe+ incorporation with MOA, AOA, PAN, and TAN." },
+      { "slug": "llp-registration", "name": "LLP Registration", "shortDesc": "Limited Liability Partnership formation and LLP agreement drafting." },
+      { "slug": "one-person-company", "name": "One Person Company (OPC)", "shortDesc": "Solo founder corporate entity with limited liability protection." },
+      { "slug": "partnership-firm", "name": "Partnership Firm Registration", "shortDesc": "Partnership deed drafting and Registrar of Firms filing." },
+      { "slug": "proprietorship-registration", "name": "Proprietorship Registration", "shortDesc": "Fast-track sole proprietorship setup with statutory registrations." },
+      { "slug": "section-8-company", "name": "Section 8 Company (NGO)", "shortDesc": "Non-profit corporate registration for charitable and social objectives." },
+      { "slug": "public-limited-company", "name": "Public Limited Company", "shortDesc": "Large-scale corporate structuring for public capital participation." },
+      { "slug": "producer-company", "name": "Producer Company Registration", "shortDesc": "Agri-producer and cooperative corporate entity registration." },
+      { "slug": "gst-registration", "name": "GST Registration", "shortDesc": "New GSTIN application, principal place verification, and HSN mapping." },
+      { "slug": "msme-udyam-registration", "name": "MSME / Udyam Registration", "shortDesc": "Official Ministry of MSME Udyam certificate for scheme benefits." },
+      { "slug": "startup-india-dpiit", "name": "Startup India / DPIIT Recognition", "shortDesc": "DPIIT certification for tax exemptions and seed fund eligibility." },
+      { "slug": "iec-registration", "name": "Import Export Code (IEC)", "shortDesc": "DGFT IEC issuance for cross-border goods and services trade." },
+      { "slug": "dsc-application", "name": "Digital Signature Certificate (DSC)", "shortDesc": "Class 3 DSC tokens for MCA, GST, and e-tendering portals." },
+      { "slug": "din-allotment", "name": "Director Identification Number (DIN)", "shortDesc": "DIN allotment and KYC verification for company directors." }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "taxation-gst-services",
+    "navGroup": "business-solutions",
+    "title": "Taxation & GST Services",
+    "shortDescription": "End-to-end GST filings, reconciliation, ITR & TDS compliance, and strategic corporate tax advisory.",
+    "icon": "Receipt",
+    "services": [
+      { "slug": "gst-registration-tax", "name": "GST Registration", "shortDesc": "Regular, composition, and ISD GST registration assistance." },
+      { "slug": "gst-return-filing", "name": "GST Return Filing", "shortDesc": "Timely GSTR-1, GSTR-3B, and quarterly QRMP filings." },
+      { "slug": "gst-annual-return", "name": "GST Annual Return", "shortDesc": "GSTR-9 and GSTR-9C reconciliation statement preparation." },
+      { "slug": "gst-reconciliation", "name": "GST Reconciliation", "shortDesc": "GSTR-2B input tax credit matching and vendor follow-up." },
+      { "slug": "gst-advisory", "name": "GST Advisory", "shortDesc": "HSN/SAC classification, place of supply, and rate structuring." },
+      { "slug": "gst-refund", "name": "GST Refund", "shortDesc": "Export LUT refunds and inverted duty structure claims." },
+      { "slug": "gst-cancellation", "name": "GST Cancellation", "shortDesc": "Voluntary surrender and final return GSTR-10 filing." },
+      { "slug": "itr-filing", "name": "ITR Filing", "shortDesc": "Corporate, LLP, firm, and individual income tax return filing." },
+      { "slug": "tds-filing", "name": "TDS Filing", "shortDesc": "Quarterly 24Q, 26Q, 27Q returns and Form 16/16A issuance." },
+      { "slug": "tax-planning", "name": "Tax Planning", "shortDesc": "Legitimate tax optimization under prevailing statutory provisions." },
+      { "slug": "tax-compliance", "name": "Tax Compliance", "shortDesc": "Advance tax computation, statutory notices, and audit readiness." },
+      { "slug": "business-tax-consultancy", "name": "Business Tax Consultancy", "shortDesc": "Structuring transactions and inter-company tax efficiency." }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "accounting-financial-management",
+    "navGroup": "business-solutions",
+    "title": "Accounting & Financial Management",
+    "shortDescription": "Precision bookkeeping, MIS reporting, financial modelling, payroll, and Virtual CFO leadership.",
+    "icon": "Calculator",
+    "services": [
+      { "slug": "bookkeeping", "name": "Bookkeeping", "shortDesc": "Daily ledger maintenance, bank reconciliation, and voucher entry." },
+      { "slug": "financial-statements", "name": "Financial Statements", "shortDesc": "Schedule III compliant annual and interim financial statements." },
+      { "slug": "balance-sheet", "name": "Balance Sheet Preparation", "shortDesc": "Accurate asset, liability, and equity position reporting." },
+      { "slug": "profit-and-loss", "name": "Profit & Loss Reporting", "shortDesc": "Revenue, COGS, and EBITDA margin tracking statements." },
+      { "slug": "cash-flow-management", "name": "Cash Flow Management", "shortDesc": "Working capital tracking and liquidity forecasting." },
+      { "slug": "payroll-accounting", "name": "Payroll Accounting", "shortDesc": "Salary structuring, statutory deductions, and payslip runs." },
+      { "slug": "ap-ar-management", "name": "AP/AR Management", "shortDesc": "Vendor payables, customer receivables, and aging control." },
+      { "slug": "mis-reporting", "name": "MIS Reporting", "shortDesc": "Monthly executive dashboards and unit-level performance reports." },
+      { "slug": "financial-modelling", "name": "Financial Modelling", "shortDesc": "Dynamic 3-statement and DCF models for boards and investors." },
+      { "slug": "budgeting-forecasting", "name": "Budgeting & Forecasting", "shortDesc": "Annual operating budgets and variance analysis." },
+      { "slug": "virtual-cfo", "name": "Virtual CFO", "shortDesc": "On-demand strategic finance leadership without full-time overhead." }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "roc-corporate-compliance",
+    "navGroup": "business-solutions",
+    "title": "ROC & Corporate Compliance",
+    "shortDescription": "Complete MCA secretarial compliance, annual filings, share transfers, and corporate governance.",
+    "icon": "FileCheck2",
+    "services": [
+      { "slug": "annual-roc-filing", "name": "Annual ROC Filing", "shortDesc": "End-to-end MCA annual statutory compliance management." },
+      { "slug": "aoc-4-filing", "name": "Form AOC-4 Filing", "shortDesc": "Filing of financial statements and board reports with ROC." },
+      { "slug": "mgt-7-filing", "name": "Form MGT-7 / 7A Filing", "shortDesc": "Annual return filing for companies and OPC/small companies." },
+      { "slug": "dir-3-kyc", "name": "DIR-3 KYC", "shortDesc": "Mandatory annual DIN KYC verification for all directors." },
+      { "slug": "director-changes", "name": "Director Appointment & Resignation", "shortDesc": "DIR-12 filings, board resolutions, and statutory register updates." },
+      { "slug": "share-transfer", "name": "Share Transfer Compliance", "shortDesc": "SH-4 execution, stamp duty, and cap table updates." },
+      { "slug": "company-name-change", "name": "Company Name Change", "shortDesc": "RUN reservation, MGT-14, and INC-24 name alteration." },
+      { "slug": "registered-office-change", "name": "Registered Office Change", "shortDesc": "INC-22 filings for intra-city or inter-state office shifts." },
+      { "slug": "authorised-capital-increase", "name": "Authorised Capital Increase", "shortDesc": "SH-7 filing and MOA capital clause amendment." },
+      { "slug": "moa-aoa-amendments", "name": "MOA / AOA Amendments", "shortDesc": "Alteration of object clauses and articles of association." },
+      { "slug": "llp-compliance", "name": "LLP Annual Compliance", "shortDesc": "Form 8 statement of accounts and Form 11 annual return." },
+      { "slug": "corporate-closure", "name": "Company Closure Filing", "shortDesc": "STK-2 fast-track strike-off for inactive corporate entities." }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "licenses-government-registrations",
+    "navGroup": "business-solutions",
+    "title": "Licenses & Government Registrations",
+    "shortDescription": "Statutory operating licenses including FSSAI, Shops & Establishment, EPFO, ESIC, and NOCs.",
+    "icon": "Stamp",
+    "services": [
+      { "slug": "fssai-license", "name": "FSSAI Registration & License", "shortDesc": "Basic, State, and Central food business operator licensing." },
+      { "slug": "trade-license", "name": "Trade License", "shortDesc": "Municipal trade license issuance and annual renewals." },
+      { "slug": "shops-establishment", "name": "Shops & Establishment License", "shortDesc": "State labour department commercial establishment registration." },
+      { "slug": "professional-tax", "name": "Professional Tax Registration", "shortDesc": "PTEC and PTRC enrollment and monthly/annual filings." },
+      { "slug": "factory-license", "name": "Factory License", "shortDesc": "Factory Act plan approval and manufacturing unit licensing." },
+      { "slug": "labour-law-compliance", "name": "Labour Law Compliance", "shortDesc": "Statutory registers, CLRA, and workplace compliance audits." },
+      { "slug": "epfo-registration", "name": "EPFO Registration", "shortDesc": "Provident Fund employer code and monthly ECR filing." },
+      { "slug": "esic-registration", "name": "ESIC Registration", "shortDesc": "Employee State Insurance registration and monthly returns." },
+      { "slug": "pollution-control-noc", "name": "Pollution Control NOC", "shortDesc": "Consent to Establish (CTE) and Operate (CTO) from SPCB." },
+      { "slug": "fire-safety-noc", "name": "Fire Safety NOC", "shortDesc": "Fire department inspection coordination and safety clearance." },
+      { "slug": "industry-specific-licenses", "name": "Industry-Specific Licenses", "shortDesc": "Sectoral permits for healthcare, logistics, fintech, and retail." }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "trademark-intellectual-property",
+    "navGroup": "legal-certifications",
+    "title": "Trademark & Intellectual Property",
+    "shortDescription": "Brand protection, trademark registration, objection replies, copyright, patent, and design IP.",
+    "icon": "Award",
+    "services": [
+      { "slug": "trademark-search", "name": "Trademark Search", "shortDesc": "Comprehensive class-wise IP India availability and conflict search." },
+      { "slug": "trademark-registration", "name": "Trademark Registration", "shortDesc": "TM-A filing for wordmarks, logos, and brand taglines." },
+      { "slug": "trademark-objection-reply", "name": "Trademark Objection Reply", "shortDesc": "Legal examination report responses and hearing representation." },
+      { "slug": "trademark-renewal", "name": "Trademark Renewal", "shortDesc": "10-year TM-R renewal to maintain uninterrupted brand rights." },
+      { "slug": "trademark-assignment", "name": "Trademark Assignment", "shortDesc": "IP ownership transfer deeds and TM-P registry recordal." },
+      { "slug": "copyright-registration", "name": "Copyright Registration", "shortDesc": "Protection for software code, literary, artistic, and media works." },
+      { "slug": "patent-filing", "name": "Patent Filing Assistance", "shortDesc": "Provisional and complete patent specification drafting support." },
+      { "slug": "design-registration", "name": "Design Registration", "shortDesc": "Industrial design protection for unique product aesthetics." },
+      { "slug": "brand-protection", "name": "Brand Protection", "shortDesc": "Watch services, cease-and-desist notices, and infringement defense." },
+      { "slug": "ip-advisory", "name": "IP Advisory", "shortDesc": "Portfolio strategy, licensing agreements, and IP valuation." }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "certifications",
+    "navGroup": "legal-certifications",
+    "title": "Certifications",
+    "shortDescription": "Global quality, security, and safety certifications including ISO 9001, 27001, HACCP, GMP, and CE.",
+    "icon": "BadgeCheck",
+    "services": [
+      { "slug": "iso-9001", "name": "ISO 9001 (Quality Management)", "shortDesc": "QMS documentation, internal audit, and certification support." },
+      { "slug": "iso-14001", "name": "ISO 14001 (Environmental)", "shortDesc": "Environmental Management System compliance and certification." },
+      { "slug": "iso-45001", "name": "ISO 45001 (Occupational Health & Safety)", "shortDesc": "OH&S framework implementation for industrial and corporate sites." },
+      { "slug": "iso-22000", "name": "ISO 22000 (Food Safety)", "shortDesc": "FSMS standards for food manufacturing and supply chains." },
+      { "slug": "iso-27001", "name": "ISO 27001 (Information Security)", "shortDesc": "ISMS controls and audit readiness for tech and SaaS firms." },
+      { "slug": "iso-13485", "name": "ISO 13485 (Medical Devices)", "shortDesc": "Quality standards for medical device design and manufacturing." },
+      { "slug": "haccp-certification", "name": "HACCP Certification", "shortDesc": "Hazard Analysis Critical Control Point food safety compliance." },
+      { "slug": "gmp-certification", "name": "GMP Certification", "shortDesc": "Good Manufacturing Practice certification for pharma and food." },
+      { "slug": "ce-marking", "name": "CE Marking", "shortDesc": "European conformity assessment for export-ready products." },
+      { "slug": "industry-quality-certifications", "name": "Industry-Specific Quality Certifications", "shortDesc": "Specialized sectoral accreditations and compliance marks." }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "government-schemes-subsidy",
+    "navGroup": "finance-funding",
+    "title": "Government Schemes & Subsidy Assistance",
+    "shortDescription": "Eligibility mapping, DPRs, and application support for Startup India, CGTMSE, PMEGP, MUDRA, and GeM.",
+    "icon": "Landmark",
+    "services": [
+      { "slug": "startup-india-scheme", "name": "Startup India", "shortDesc": "DPIIT recognition, tax holiday, and Seed Fund scheme applications." },
+      { "slug": "msme-schemes", "name": "MSME Subsidy Schemes", "shortDesc": "Central and state MSME technology, patent, and ISO subsidies." },
+      { "slug": "cgtmse-scheme", "name": "CGTMSE Credit Guarantee", "shortDesc": "Collateral-free loan documentation under CGTMSE cover." },
+      { "slug": "pmegp-scheme", "name": "PMEGP Loan Subsidy", "shortDesc": "KVIC portal application and EDP training coordination." },
+      { "slug": "mudra-scheme", "name": "MUDRA Yojana", "shortDesc": "Shishu, Kishore, and Tarun micro-enterprise loan facilitation." },
+      { "slug": "stand-up-india-scheme", "name": "Stand-Up India", "shortDesc": "Greenfield enterprise project reports for eligible founders." },
+      { "slug": "pmfme-scheme", "name": "PMFME Food Processing", "shortDesc": "35% credit-linked subsidy assistance for food units." },
+      { "slug": "state-subsidies", "name": "State Subsidies", "shortDesc": "State industrial policy incentives, SGST, and power rebates." },
+      { "slug": "credit-linked-subsidy", "name": "Credit-Linked Subsidy", "shortDesc": "Capital subsidy structuring for machinery and plant upgrades." },
+      { "slug": "govt-grant-application", "name": "Govt Grant Application", "shortDesc": "Proposal drafting for R&D, BIRAC, and ministry innovation grants." },
+      { "slug": "incubator-accelerator-scheme", "name": "Incubator / Accelerator Support", "shortDesc": "Connecting startups to recognized incubators for grant access." },
+      { "slug": "govt-tender-registration", "name": "Govt Tender Registration", "shortDesc": "e-Procurement, CPPP, and state tender portal onboarding." },
+      { "slug": "gem-registration", "name": "GeM Registration", "shortDesc": "Government e-Marketplace seller profile and catalog setup." }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "business-loans-financial-assistance",
+    "navGroup": "finance-funding",
+    "title": "Business Loans & Financial Assistance",
+    "shortDescription": "Institutional debt facilitation, working capital, machinery finance, LAP, and banking partner referrals.",
+    "icon": "Banknote",
+    "services": [
+      { "slug": "msme-loans", "name": "MSME Loans", "shortDesc": "Structured term and working capital debt for registered MSMEs." },
+      { "slug": "unsecured-loans", "name": "Unsecured Business Loans", "shortDesc": "Collateral-free cash-flow-based institutional credit." },
+      { "slug": "working-capital", "name": "Working Capital Finance", "shortDesc": "CC, OD, and inventory financing for operational liquidity." },
+      { "slug": "term-loan", "name": "Term Loan", "shortDesc": "Long-term capital expenditure and asset acquisition loans." },
+      { "slug": "machinery-finance", "name": "Machinery Finance", "shortDesc": "Equipment and plant machinery financing with partner lenders." },
+      { "slug": "project-finance", "name": "Project Finance", "shortDesc": "Large-ticket greenfield and brownfield project debt structuring." },
+      { "slug": "secured-finance", "name": "Secured Finance", "shortDesc": "Lower-interest asset-backed commercial credit facilities." },
+      { "slug": "loan-against-property", "name": "Loan Against Property (LAP)", "shortDesc": "Commercial and residential property-backed business funding." },
+      { "slug": "invoice-financing", "name": "Invoice Financing", "shortDesc": "Bill discounting and receivable-backed liquidity solutions." },
+      { "slug": "supply-chain-finance", "name": "Supply Chain Finance", "shortDesc": "Vendor and dealer financing programs for enterprise ecosystems." },
+      { "slug": "startup-funding-debt", "name": "Startup Funding", "shortDesc": "Venture debt and early-stage institutional credit facilitation." },
+      { "slug": "expansion-finance", "name": "Expansion Finance", "shortDesc": "Growth capital for new branches, plants, and market entry." },
+      { "slug": "loan-documentation", "name": "Loan Documentation", "shortDesc": "CMA data, projections, and KYC dossier preparation." },
+      { "slug": "partner-referral", "name": "Partner Referral", "shortDesc": "Curated introductions to banks and RBI-regulated NBFCs." }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "startup-funding-investor-support",
+    "navGroup": "finance-funding",
+    "title": "Startup Funding & Investor Support",
+    "shortDescription": "Pitch decks, business valuations, financial modelling, and Angel/VC investor readiness.",
+    "icon": "TrendingUp",
+    "services": [
+      { "slug": "funding-advisory", "name": "Funding Advisory", "shortDesc": "Stage-appropriate capital strategy across equity and non-dilutive routes." },
+      { "slug": "angel-readiness", "name": "Angel Readiness", "shortDesc": "Pre-seed data room, cap table hygiene, and angel pitch prep." },
+      { "slug": "vc-readiness", "name": "VC Readiness", "shortDesc": "Series A/B metrics, cohort analysis, and institutional due diligence." },
+      { "slug": "pitch-deck", "name": "Pitch Deck", "shortDesc": "Compelling, data-backed investor narrative and deck design." },
+      { "slug": "investor-presentation", "name": "Investor Presentation", "shortDesc": "Executive summary teasers and boardroom presentation coaching." },
+      { "slug": "business-valuation", "name": "Business Valuation", "shortDesc": "DCF, comparable, and venture-method valuation reports." },
+      { "slug": "startup-financial-modelling", "name": "Financial Modelling", "shortDesc": "5-year unit economics, burn rate, and sensitivity models." },
+      { "slug": "startup-financial-planning", "name": "Startup Financial Planning", "shortDesc": "Runway extension, ESOP pool structuring, and treasury plan." },
+      { "slug": "fundraising-strategy", "name": "Fundraising Strategy", "shortDesc": "Round sizing, instrument selection (SAFE/CCD), and timeline." },
+      { "slug": "investor-connect", "name": "Investor Connect", "shortDesc": "Warm introductions to relevant angel networks and funds." },
+      { "slug": "incubator-connect", "name": "Incubator Connect", "shortDesc": "Applications to premier university and govt-backed incubators." },
+      { "slug": "accelerator-support", "name": "Accelerator Support", "shortDesc": "Cohort application prep and demo-day readiness." }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "website-web-development",
+    "navGroup": "technology-cyber",
+    "title": "Website & Web Development",
+    "shortDescription": "High-performance corporate websites, e-commerce platforms, custom web apps, and enterprise portals.",
+    "icon": "Globe",
+    "services": [
+      { "slug": "corporate-website", "name": "Corporate Website", "shortDesc": "Ultra-fast, SEO-ready enterprise web presence built with Next.js." },
+      { "slug": "business-website", "name": "Business Website", "shortDesc": "Conversion-focused websites tailored for MSMEs and service brands." },
+      { "slug": "ecommerce-website", "name": "E-commerce Website", "shortDesc": "Scalable online storefronts with payment gateway and logistics sync." },
+      { "slug": "custom-web-app", "name": "Custom Web App", "shortDesc": "Full-stack interactive web applications engineered to spec." },
+      { "slug": "enterprise-portal", "name": "Enterprise Portal", "shortDesc": "Role-based client, vendor, and partner self-service portals." },
+      { "slug": "marketplace-platform", "name": "Marketplace", "shortDesc": "Multi-vendor B2B/B2C marketplace platforms with split settlements." },
+      { "slug": "landing-page", "name": "Landing Page", "shortDesc": "High-velocity campaign pages optimized for paid ad conversions." },
+      { "slug": "wordpress-development", "name": "WordPress", "shortDesc": "Hardened, custom-themed WordPress CMS deployments." },
+      { "slug": "website-redesign", "name": "Website Redesign", "shortDesc": "Modern UI/UX overhaul with Core Web Vitals optimization." },
+      { "slug": "website-maintenance", "name": "Website Maintenance", "shortDesc": "Ongoing uptime monitoring, backups, and feature updates." },
+      { "slug": "domain-and-hosting", "name": "Domain & Hosting", "shortDesc": "Managed cloud DNS, Vercel/AWS hosting, and SSL provisioning." }
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "mobile-app-software-development",
+    "navGroup": "technology-cyber",
+    "title": "Mobile App & Software Development",
+    "shortDescription": "Android/iOS apps, custom ERP & CRM software, SaaS platforms, and enterprise API integrations.",
+    "icon": "Smartphone",
+    "services": [
+      { "slug": "android-app", "name": "Android App", "shortDesc": "Native and modern Android applications built for Play Store scale." },
+      { "slug": "ios-app", "name": "iOS App", "shortDesc": "Polished iPhone and iPad apps adhering to Apple HIG standards." },
+      { "slug": "cross-platform-app", "name": "Cross-Platform App", "shortDesc": "Unified React Native / Flutter apps for rapid dual-OS launch." },
+      { "slug": "custom-software", "name": "Custom Software", "shortDesc": "Bespoke desktop and cloud software tailored to unique workflows." },
+      { "slug": "erp-development", "name": "ERP", "shortDesc": "Modular Enterprise Resource Planning for finance, ops, and supply." },
+      { "slug": "crm-development", "name": "CRM", "shortDesc": "Custom Customer Relationship Management with pipeline automation." },
+      { "slug": "saas-engineering", "name": "SaaS", "shortDesc": "Multi-tenant cloud SaaS architecture with subscription billing." },
+      { "slug": "inventory-software", "name": "Inventory", "shortDesc": "Real-time multi-warehouse stock, barcode, and SKU tracking." },
+      { "slug": "hrms-software", "name": "HRMS", "shortDesc": "Attendance, leave, payroll, and employee lifecycle software." },
+      { "slug": "billing-accounting-software", "name": "Billing & Accounting", "shortDesc": "GST-compliant invoicing, e-way bill, and ledger software." },
+      { "slug": "api-development", "name": "API Development", "shortDesc": "Secure REST and GraphQL microservices with thorough docs." },
+      { "slug": "system-integration", "name": "Integration", "shortDesc": "Payment, ERP, logistics, and third-party webhook integrations." }
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "ai-automation-digital-transformation",
+    "navGroup": "technology-cyber",
+    "title": "AI, Automation & Digital Transformation",
+    "shortDescription": "AI chatbots, WhatsApp & CRM automation, workflow orchestration, and intelligent document processing.",
+    "icon": "Cpu",
+    "services": [
+      { "slug": "ai-chatbot", "name": "AI Chatbot", "shortDesc": "LLM-powered conversational assistants trained on your knowledge base." },
+      { "slug": "customer-support-automation", "name": "Customer Support Automation", "shortDesc": "24/7 automated ticket triage, FAQ resolution, and escalation." },
+      { "slug": "ai-lead-management", "name": "AI Lead Management", "shortDesc": "Automated lead scoring, qualification, and instant follow-up." },
+      { "slug": "workflow-automation", "name": "Workflow Automation", "shortDesc": "Eliminating manual repetitive tasks across departments." },
+      { "slug": "business-process-automation", "name": "BPA", "shortDesc": "End-to-end Business Process Automation for enterprise scale." },
+      { "slug": "crm-automation", "name": "CRM Automation", "shortDesc": "Automated pipeline triggers, reminders, and deal stage updates." },
+      { "slug": "whatsapp-automation", "name": "WhatsApp Automation", "shortDesc": "Official WhatsApp Business API bots, alerts, and catalogs." },
+      { "slug": "ai-analytics", "name": "AI Analytics", "shortDesc": "Predictive forecasting and natural-language BI reporting." },
+      { "slug": "document-processing", "name": "Document Processing", "shortDesc": "OCR and AI extraction for invoices, KYC, and contracts." },
+      { "slug": "ai-integration", "name": "AI Integration", "shortDesc": "Embedding custom AI models into existing ERPs and portals." },
+      { "slug": "digital-transformation", "name": "Digital Transformation", "shortDesc": "Legacy-to-cloud modernization roadmaps and execution." }
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "digital-marketing-branding",
+    "navGroup": "growth-operations",
+    "title": "Digital Marketing & Branding",
+    "shortDescription": "Performance marketing, SEO, social media, brand identity, video production, and ORM.",
+    "icon": "Megaphone",
+    "services": [
+      { "slug": "seo-services", "name": "SEO", "shortDesc": "Technical, on-page, and authority SEO for organic search dominance." },
+      { "slug": "social-media-marketing", "name": "SMM", "shortDesc": "Strategic LinkedIn, Instagram, and X brand growth." },
+      { "slug": "google-ads", "name": "Google Ads", "shortDesc": "High-ROI search, display, and shopping ad campaigns." },
+      { "slug": "meta-ads", "name": "Meta Ads", "shortDesc": "Targeted Facebook and Instagram lead and conversion funnels." },
+      { "slug": "performance-marketing", "name": "Performance Marketing", "shortDesc": "Data-driven CAC/ROAS optimization across paid channels." },
+      { "slug": "content-marketing", "name": "Content Marketing", "shortDesc": "Thought leadership, whitepapers, blogs, and case studies." },
+      { "slug": "email-marketing", "name": "Email Marketing", "shortDesc": "Automated lifecycle drips and B2B newsletter campaigns." },
+      { "slug": "whatsapp-marketing", "name": "WhatsApp Marketing", "shortDesc": "Compliant broadcast campaigns and rich media engagement." },
+      { "slug": "branding-strategy", "name": "Branding Strategy", "shortDesc": "Brand positioning, voice, and market differentiation." },
+      { "slug": "logo-design", "name": "Logo Design", "shortDesc": "Bespoke corporate emblems and visual brand guidelines." },
+      { "slug": "graphic-design", "name": "Graphic Design", "shortDesc": "Corporate collateral, brochures, pitch decks, and ad creatives." },
+      { "slug": "video-editing", "name": "Video Editing", "shortDesc": "Corporate explainers, product demos, and social reels." },
+      { "slug": "online-reputation-management", "name": "ORM", "shortDesc": "Brand sentiment monitoring and review management." },
+      { "slug": "marketing-analytics", "name": "Marketing Analytics", "shortDesc": "GA4, attribution modelling, and conversion tracking." }
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "sales-business-development",
+    "navGroup": "growth-operations",
+    "title": "Sales & Business Development Support",
+    "shortDescription": "B2B/B2C lead generation, inside sales, telecalling, channel partner development, and BD outsourcing.",
+    "icon": "Target",
+    "services": [
+      { "slug": "lead-generation", "name": "B2B / B2C Lead Gen", "shortDesc": "Targeted prospect list building and multi-channel outreach." },
+      { "slug": "telecalling", "name": "Telecalling", "shortDesc": "Trained outbound calling desks for qualification and follow-up." },
+      { "slug": "inside-sales", "name": "Inside Sales", "shortDesc": "Remote consultative selling and demo-to-close execution." },
+      { "slug": "outbound-sales", "name": "Outbound Sales", "shortDesc": "Structured cold email, LinkedIn, and call cadences." },
+      { "slug": "customer-acquisition", "name": "Customer Acquisition", "shortDesc": "Full-funnel customer onboarding and conversion management." },
+      { "slug": "sales-process-mgmt", "name": "Sales Process Mgmt", "shortDesc": "Playbooks, scripts, and conversion stage optimization." },
+      { "slug": "sales-crm-implementation", "name": "CRM Implementation", "shortDesc": "HubSpot, Zoho, or custom CRM rollout for sales teams." },
+      { "slug": "sales-team-support", "name": "Sales Team Support", "shortDesc": "Dedicated SDR/BDR pods augmenting your internal team." },
+      { "slug": "channel-partner-development", "name": "Channel Partner", "shortDesc": "Distributor, reseller, and franchise partner onboarding." },
+      { "slug": "bd-outsourcing", "name": "BD Outsourcing", "shortDesc": "End-to-end outsourced business development operations." },
+      { "slug": "appointment-setting", "name": "Appointment Setting", "shortDesc": "Qualified C-suite and decision-maker meeting scheduling." }
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "hr-recruitment-support",
+    "navGroup": "growth-operations",
+    "title": "HR & Recruitment Support",
+    "shortDescription": "Talent acquisition, HR consultancy, payroll processing, onboarding, and HRMS implementation.",
+    "icon": "Users",
+    "services": [
+      { "slug": "recruitment", "name": "Recruitment", "shortDesc": "End-to-end candidate sourcing, screening, and interview coordination." },
+      { "slug": "hiring-support", "name": "Hiring Support", "shortDesc": "Volume and specialized tech/corporate role hiring." },
+      { "slug": "hr-consultancy", "name": "HR Consultancy", "shortDesc": "Org design, compensation benchmarking, and retention strategy." },
+      { "slug": "payroll-processing", "name": "Payroll Processing", "shortDesc": "Accurate monthly payroll, PF/ESIC, and TDS compliance." },
+      { "slug": "hr-documentation", "name": "HR Documentation", "shortDesc": "Offer letters, NDAs, employment contracts, and relieving letters." },
+      { "slug": "employee-onboarding", "name": "Onboarding", "shortDesc": "Structured induction workflows and background verification." },
+      { "slug": "hr-policy", "name": "HR Policy", "shortDesc": "Employee handbooks, POSH, and leave policy drafting." },
+      { "slug": "performance-management", "name": "Performance Mgmt", "shortDesc": "OKR/KPI appraisal frameworks and review cycles." },
+      { "slug": "workforce-planning", "name": "Workforce Planning", "shortDesc": "Headcount budgeting and skill-gap forecasting." },
+      { "slug": "hrms-implementation", "name": "HRMS Implementation", "shortDesc": "Digital HR portal deployment and employee self-service." }
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "business-closure-restructuring",
+    "navGroup": "growth-operations",
+    "title": "Business Closure & Restructuring",
+    "shortDescription": "Compliant Pvt Ltd & LLP closures, deregistrations, strike-off filings, and corporate restructuring.",
+    "icon": "RefreshCw",
+    "services": [
+      { "slug": "pvt-ltd-closure", "name": "Pvt Ltd Closure", "shortDesc": "Compliant winding-up and MCA fast-track exit (FTE) filings." },
+      { "slug": "llp-closure", "name": "LLP Closure", "shortDesc": "Form 24 LLP strike-off and partner resolution filings." },
+      { "slug": "partnership-closure", "name": "Partnership Closure", "shortDesc": "Dissolution deed drafting and Registrar intimation." },
+      { "slug": "deregistration", "name": "Deregistration", "shortDesc": "Surrender of GST, MSME, Shops & Est, and bank accounts." },
+      { "slug": "strike-off-docs", "name": "Strike-Off Docs", "shortDesc": "Indemnity bonds, affidavits, and statement of accounts." },
+      { "slug": "compliance-review", "name": "Compliance Review", "shortDesc": "Pre-closure audit of pending ROC and tax obligations." },
+      { "slug": "restructuring-advisory", "name": "Restructuring Advisory", "shortDesc": "Entity conversion, demerger, and turnaround planning." },
+      { "slug": "corporate-record-mgmt", "name": "Corporate Record Mgmt", "shortDesc": "Statutory archive maintenance and post-closure records." }
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "import-export-international-business",
+    "navGroup": "growth-operations",
+    "title": "Import, Export & International Business",
+    "shortDescription": "IEC assistance, export-import documentation, global market research, and cross-border trade compliance.",
+    "icon": "Ship",
+    "services": [
+      { "slug": "iec-assistance", "name": "IEC Assistance", "shortDesc": "New IEC registration, modification, and annual DGFT update." },
+      { "slug": "export-import-docs", "name": "Export / Import Docs", "shortDesc": "Commercial invoices, packing lists, COO, and shipping bills." },
+      { "slug": "international-consultancy", "name": "International Consultancy", "shortDesc": "Cross-border entry strategy and Incoterms advisory." },
+      { "slug": "export-market-research", "name": "Export Market Research", "shortDesc": "HS-code global demand analysis and buyer identification." },
+      { "slug": "export-promotion", "name": "Export Promotion", "shortDesc": "EPC membership, RoDTEP, and export incentive claims." },
+      { "slug": "trade-compliance", "name": "Trade Compliance", "shortDesc": "FEMA, RBI EDPMS/IDPMS reconciliation, and customs compliance." },
+      { "slug": "international-setup", "name": "International Setup", "shortDesc": "Structuring overseas subsidiaries and global expansion." }
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "business-operations-outsourcing",
+    "navGroup": "growth-operations",
+    "title": "Business Operations & Outsourcing",
+    "shortDescription": "Managed back-office operations, virtual assistants, BPO support, and operational MIS reporting.",
+    "icon": "Layers",
+    "services": [
+      { "slug": "back-office", "name": "Back Office", "shortDesc": "Dedicated remote teams for daily operational processing." },
+      { "slug": "data-entry", "name": "Data Entry", "shortDesc": "High-accuracy data digitization, cleansing, and CRM updates." },
+      { "slug": "virtual-assistant", "name": "Virtual Assistant", "shortDesc": "Executive scheduling, correspondence, and research support." },
+      { "slug": "customer-support-bpo", "name": "Customer Support", "shortDesc": "Omnichannel email, chat, and voice customer care desks." },
+      { "slug": "documentation-mgmt", "name": "Documentation Mgmt", "shortDesc": "Digital indexing, contract archiving, and compliance tracking." },
+      { "slug": "bpo-services", "name": "BPO", "shortDesc": "Scalable Business Process Outsourcing for enterprise workflows." },
+      { "slug": "admin-support", "name": "Admin Support", "shortDesc": "Vendor coordination, procurement tracking, and office ops." },
+      { "slug": "operational-process-mgmt", "name": "Operational Process Mgmt", "shortDesc": "SLA-driven process execution and continuous improvement." },
+      { "slug": "mis-and-reporting", "name": "MIS & Reporting", "shortDesc": "Daily, weekly, and monthly operational intelligence packs." }
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "cyber-security-ethical-hacking",
+    "navGroup": "technology-cyber",
+    "title": "Cyber Security & Ethical Hacking",
+    "shortDescription": "Emergency website hack recovery, VAPT, web & mobile bug testing, malware removal, and 24/7 server hardening.",
+    "icon": "ShieldAlert",
+    "featured": true,
+    "badge": "24/7 Defense",
+    "services": [
+      { "slug": "website-hack-recovery", "name": "Website Hack Recovery & Emergency Response", "shortDesc": "Immediate breach containment, backdoor removal, and clean site restoration." },
+      { "slug": "vapt-penetration-testing", "name": "Vulnerability Assessment & Penetration Testing (VAPT)", "shortDesc": "OWASP-aligned manual and automated security audits with executive reports." },
+      { "slug": "web-mobile-bug-testing", "name": "Web & Mobile App Bug Testing", "shortDesc": "Deep security QA to identify auth bypasses, XSS, SQLi, and logic flaws." },
+      { "slug": "malware-ransomware-removal", "name": "Malware & Ransomware Removal", "shortDesc": "Forensic cleanup, blacklist delisting, and payload eradication." },
+      { "slug": "api-server-security-audit", "name": "API & Server Security Audit", "shortDesc": "Cloud, Linux, Docker, and REST/GraphQL endpoint security reviews." },
+      { "slug": "ssl-firewall-hardening", "name": "SSL/Firewall Hardening & Continuous Security Monitoring", "shortDesc": "WAF rules, DDoS mitigation, SSL/TLS enforcement, and 24/7 monitoring." }
+    ]
+  }
+]
+
