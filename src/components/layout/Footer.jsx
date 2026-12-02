@@ -18,9 +18,9 @@ export default function Footer() {
               <Image
                 src="/logo.png"
                 alt={company.name}
-                width={170}
-                height={52}
-                className="h-12 w-auto object-contain"
+                width={220}
+                height={68}
+                className="h-16 sm:h-18 w-auto object-contain"
               />
             </div>
 

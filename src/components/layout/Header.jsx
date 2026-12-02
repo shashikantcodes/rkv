@@ -51,7 +51,7 @@ export default function Header() {
         }`}
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex h-16 lg:h-[72px] items-center justify-between gap-4">
+          <div className="flex h-[74px] lg:h-[84px] items-center justify-between gap-4">
             {/* Brand Logo */}
             <Link
               href="/"
@@ -61,11 +61,11 @@ export default function Header() {
                 <Image
                   src="/logo.png"
                   alt={company.name}
-                  width={160}
-                  height={46}
+                  width={210}
+                  height={60}
                   priority
                   onError={() => setLogoError(true)}
-                  className="h-11 w-auto object-contain"
+                  className="h-13 sm:h-14 lg:h-16 w-auto object-contain"
                 />
               ) : (
                 <div className="flex items-center gap-2.5">
